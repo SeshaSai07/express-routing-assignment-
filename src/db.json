@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": 1768885066685,
+      "name": "Sai",
+      "email": "sai@gmail.com"
+    }
+  ],
+  "todos": [
+    {
+      "id": 1768885789123,
+      "task": "Build a REST API",
+      "completed": false
+    },
+    {
+      "id": 1768885823456,
+      "task": "Test the API",
+      "completed": false
+    },
+    {
+      "id": 1768885816924
+    }
+  ]
+}
